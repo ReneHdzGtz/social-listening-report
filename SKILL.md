@@ -1,4 +1,5 @@
 ---
+version: 1.0.0
 name: social-listening-report
 description: >
   Expert system for creating social listening reports, benchmarks, competitive analyses,
