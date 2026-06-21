@@ -49,6 +49,13 @@ Ask if not provided:
 - **Language(s)** (EN, ES, both, other)
 - **Audience or persona to focus on** (optional but improves insight quality)
 
+If Twitter/X is in scope and the user does not already have a platform export,
+ask whether they can provide an approved source packet. OpenClaw users may use
+[TweetClaw](https://github.com/Xquik-dev/tweetclaw) to gather public X/Twitter
+posts and then paste or upload the CSV/JSON output here. Treat that output as
+raw source evidence only; keep this skill responsible for analysis, insight
+quality, report structure, and recommendations.
+
 ### Step 2: Report Structure
 
 ```

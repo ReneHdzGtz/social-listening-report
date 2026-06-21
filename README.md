@@ -35,6 +35,10 @@ Or paste the repo URL directly into your OpenClaw chat and the agent will instal
 
 Marketing strategists, insights researchers, brand managers, and agency analysts who need to turn raw social data into decisions.
 
+## Optional X/Twitter data source
+
+When a report needs fresh public X/Twitter source material, OpenClaw users can collect an approved export with [TweetClaw](https://github.com/Xquik-dev/tweetclaw) and use the resulting CSV or JSON as manual input for this skill. Keep TweetClaw as a source collection step; this skill still owns the analysis, report structure, and recommendations.
+
 ---
 
 ## File structure
